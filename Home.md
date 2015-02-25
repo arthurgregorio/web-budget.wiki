@@ -11,4 +11,19 @@ O guia básico compreende o mínimo necessário para que a ferramenta seja funci
 2. Uso básico, criando os primeiros cadastros
 3. Uso avançado, movimentação e fechamento
 
+#### Ambiente de Demonstração:
 
+Existe um ambiente de demonstração da ferramenta, nele é possível utilizar o sistema e conferir como a ferramenta se comporta.
+
+Por se tratar de um ambiente de testes, com recursos limitado, o sistema pode apresentar lentidão considerável em algumas rotinas.
+
+Link para acesso: [Teste webBudget](http://teste-webbudget.rhcloud.com)
+
+- Acesso administrador com acesso a todas as fetures: 
+ - Usuário: admin
+ - Senha: admin
+- Acesso com restrições de permissão:
+ - Usuário: teste1
+ - Senha: teste1
+
+O banco de dados em ambiente de testes foi pré carregado com alguns dados.

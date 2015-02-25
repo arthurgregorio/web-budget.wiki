@@ -4,3 +4,4 @@
  1. [Iniciando](https://github.com/arthurgregorio/web-budget/wiki/Iniciando)
  2. [Uso básico](https://github.com/arthurgregorio/web-budget/wiki/Uso-b%C3%A1sico)
  3. [Uso Avançado](https://github.com/arthurgregorio/web-budget/wiki/Uso-avan%C3%A7ado)
+2. [Ambiente de Demonstração](https://github.com/arthurgregorio/web-budget/wiki#ambiente-de-demonstra%C3%A7%C3%A3o)

@@ -28,7 +28,7 @@ Link para acesso: [Teste webBudget](http://teste-webbudget.rhcloud.com)
 
 O banco de dados em ambiente de testes foi pré carregado com alguns dados.
 
-#### Rotinas via banco:
+#### Rotinas via Banco:
 
 - [Reabrir período financeiro]()
 

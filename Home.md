@@ -28,6 +28,10 @@ Link para acesso: [Teste webBudget](http://teste-webbudget.rhcloud.com)
 
 O banco de dados em ambiente de testes foi pré carregado com alguns dados.
 
+#### Rotinas via banco:
+
+- [Reabrir período financeiro]()
+
 #### Changelog:
 
 O changelog é uma área dedicada exclusivamente a divulgação das novas features e correções incluídas em cada versão divulgada do sistema. 

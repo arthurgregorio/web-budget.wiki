@@ -31,6 +31,7 @@ O banco de dados em ambiente de testes foi pré carregado com alguns dados.
 #### Rotinas via Banco:
 
 - [Reabrir período financeiro](https://github.com/arthurgregorio/web-budget/wiki/Reabertura-de-Per%C3%ADodos)
+- [Excluir todas as tabelas do banco]()
 
 #### Changelog:
 

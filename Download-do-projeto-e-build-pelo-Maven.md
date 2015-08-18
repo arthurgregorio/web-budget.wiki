@@ -13,5 +13,5 @@ Dentro da pasta onde reside o arquivo _pom.xml_, execute o seguinte comando (com
 > .\maven\bin\mvn clean
 > .\maven\bin\mvn package -Pproduction
 
-Uma pasta 
+Uma pasta chamada _target_ será criada e dentro dela o arquivo webBudget-x.x.x.war estará disponível para que você faça o deploy no seu Wildfly.
 

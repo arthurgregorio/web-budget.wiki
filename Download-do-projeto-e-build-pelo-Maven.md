@@ -2,7 +2,7 @@ Fazer o build do projeto é algo muito simples quando você tem uma IDE disponí
 
 Caso não tenha, siga os passos abaixo.
 
-***Download***
+***Download e Build***
 
 [Na pagina de releases do projeto](https://github.com/arthurgregorio/web-budget/releases), selecione na versão que desejar o download dos fontes em _tar.gz_ ou _zip_ e descompacte os arquivos em uma pasta. 
 

@@ -47,3 +47,4 @@ O changelog é uma área dedicada exclusivamente a divulgação das novas featur
  - [Versão 1.2.1](https://github.com/arthurgregorio/web-budget/issues?q=milestone%3A%22webBudget+1.2.1%22)
 - Versões baseadas na nova arquitetura, CDI + Picketlink + Wildfly:
  - [Versão 2.0.0](https://github.com/arthurgregorio/web-budget/issues?q=milestone%3A%22webBudget+2.0.0%22)
+ - [Versão 2.1.0](https://github.com/arthurgregorio/web-budget/issues?q=milestone%3A%22webBudget+2.1.0%22)

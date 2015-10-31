@@ -34,7 +34,7 @@ O banco de dados em ambiente de testes foi pré carregado com alguns dados.
 
 #### Configurações extras
 
-- [Setar estágio do projeto](setar-estagio-projeto)
+- [Setar estágio do projeto](https://github.com/arthurgregorio/web-budget/wiki/Setar-est%C3%A1gio-do-projeto)
 
 #### Changelog:
 

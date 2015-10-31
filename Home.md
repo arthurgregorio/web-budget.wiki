@@ -23,9 +23,7 @@ Link para acesso: [Teste webBudget](http://teste-webbudget.rhcloud.com/webBudget
  - Usuário: admin
  - Senha: admin
  - Usuário: yolo
- - Senha: yolo123
- - Usuário: huezil
- - Senha: huezil123
+ - Senha: yolo
 
 O banco de dados em ambiente de testes foi pré carregado com alguns dados.
 
@@ -33,6 +31,10 @@ O banco de dados em ambiente de testes foi pré carregado com alguns dados.
 
 - [Reabrir período financeiro](https://github.com/arthurgregorio/web-budget/wiki/Reabertura-de-Per%C3%ADodos)
 - [Excluir todas as tabelas do banco](https://github.com/arthurgregorio/web-budget/wiki/Deletar-tabelas-via-banco)
+
+#### Configurações extras
+
+- [Setar estágio do projeto](setar-estagio-projeto)
 
 #### Changelog:
 

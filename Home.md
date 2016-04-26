@@ -8,8 +8,8 @@ Aqui será o local onde todas a documentação de instalação e uso da ferramen
 O guia básico compreende o mínimo necessário para que a ferramenta seja funciona, usável e acima de tudo, usada corretamente pelo usuário. No guia básico será demonstrado o mínimo que se deve saber para que tudo funcione.
 
 1. [Iniciando, instalação e configuração no openshift](http://arthurgregorio.eti.br/blog/geral/openshift-how-to-basic/)
-2. Uso básico, criando os primeiros cadastros
-3. Uso avançado, movimentação e fechamento
+2. [Uso básico, criando os primeiros cadastros](https://github.com/arthurgregorio/web-budget/wiki/Uso-b%C3%A1sico)
+3. [Uso avançado, movimentação e fechamento](https://github.com/arthurgregorio/web-budget/wiki/Uso-avan%C3%A7ado)
 
 #### Ambiente de Demonstração:
 

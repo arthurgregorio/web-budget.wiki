@@ -17,13 +17,11 @@ Existe um ambiente de demonstração da ferramenta, nele é possível utilizar o
 
 Por se tratar de um ambiente de testes, com recursos limitado, o sistema pode apresentar lentidão considerável em algumas rotinas.
 
-Link para acesso: [Teste webBudget](http://teste-webbudget.rhcloud.com/webBudget)
+Link para acesso: [Teste webBudget](https://teste-webbudget.rhcloud.com/)
 
-- Acesso administrador com acesso a todas as fetures: 
+- Acesso administrador com todas as features: 
  - Usuário: admin
  - Senha: admin
- - Usuário: yolo
- - Senha: yolo
 
 O banco de dados em ambiente de testes foi pré carregado com alguns dados.
 

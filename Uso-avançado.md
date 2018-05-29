@@ -1,1 +1,0 @@
-#### Uso avançado, movimentação e fechamento:

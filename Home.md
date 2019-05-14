@@ -1,6 +1,4 @@
-# Bem vindo a Wiki do webBudget
-
-Selecione abaixo a opção que deseja acessar:
+Olá e bem vindo a wiki do webBudget, selecione abaixo a opção que deseja acessar:
 
 - [Manual do Usuário](Manual-do-Usuario)
 - [Manual do desenvolvedor](Manual-do-Desenvolvedor)

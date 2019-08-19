@@ -4,8 +4,6 @@ Nesta seção será abordada a stack tecnológica utilizada no sistema e sua arq
 
 O projeto é desenvolvido utilizando a linguagem de programação Java e seus componentes para construção de aplicações web, popularmente conhecida como JavaEE.
 
-A arquitetura base utilizada pode ser encontrada neste [outro projeto open-source](https://github.com/arthurgregorio/library), também de minha autoria. O Library basicamente representa uma versão limpa (sem as funcionalidades financeiras) do webBudget.
-
 As principais tecnologias utilizadas são: 
 
 ### Frontend
@@ -27,3 +25,7 @@ As principais tecnologias utilizadas são:
 * Java versão 11 ou superior
 * Servidor de aplicação Wildfly 16 ou superior
 * Banco de dados PostgreSQL versão 10 ou superior
+
+## Arquiteutra
+
+A arquitetura base utilizada pode ser encontrada neste [outro projeto open-source](https://github.com/arthurgregorio/library), também de minha autoria. O Library basicamente representa uma versão limpa (sem as funcionalidades financeiras) do webBudget.

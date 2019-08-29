@@ -1,0 +1,21 @@
+Nesta seção iremos tratar sobre o que é necessário saber para desenvolver novas funcionalidades no projeto.
+
+## Antes de começar
+
+São pré-requisitos para quem pretende desenvolver funcionalidades no webBudget:
+
+1. Conhecer a linguagem de programação Java
+2. Conhecer sobre desenvolvimento web em Java utilizando JSF + [Primefaces](https://www.primefaces.org/)
+3. Conhecer sobre CDI ([context and dependency injection](https://blog.caelum.com.br/use-cdi-no-seu-proximo-projeto-java/)) e sua utilização com JSF
+4. Conhecer a sobre JPA e JPQL para acesso aos dados do sistema (conhecer o [Delta Spike Data](https://deltaspike.apache.org/documentation/data.html) que se assemelha muito ao Spring Data é um ponto positivo)
+
+Um conhecimento profundo não é necessário, porém, tê-lo vai facilitar alguns entendimentos da arquitetura e frameworks utilizados no projeto.
+
+> Conhecer a estrutura do [AdminLTE](https://adminlte.io/) também poderá ajudá-lo quando você precisar trabalhar na interface do sistema
+
+> Caso você seja iniciante e esta pretendendo aprender com o projeto, é recomendado começar com algo mais simples para a fixação dos conceitos. Para tal, utilize a arquitetura base do webBudget através do projeto Library, disponível [aqui](https://github.com/arthurgregorio/library)
+
+## Organização do código
+
+O código esta organizado de maneira que seja possível isolar cada camada do sistema de maneira simples e prática, facilitando o processo de manutenção e continuidade do sistema.
+

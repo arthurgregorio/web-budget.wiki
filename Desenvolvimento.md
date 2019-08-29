@@ -29,7 +29,7 @@ Representa o local onde residem todos os componentes que interagem diretamente c
 
 #### Domain
 
-Pacote destinado ao núcleo do sistema, nele está localizada toda a "lógica de negócios" do sistema, entidades e repositórios de acesso a dados. A maior parte das alterações a serem feitas no sistema alteram classes presentes dentro deste pacote.
+Pacote destinado ao núcleo do sistema, nele está localizada toda a "lógica de negócios", entidades e repositórios de acesso a dados. A maior parte das alterações a serem feitas no sistema alteram classes presentes dentro deste pacote.
 
 #### Infrastructure
 

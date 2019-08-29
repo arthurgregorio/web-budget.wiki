@@ -12,5 +12,5 @@ Um build inicial deverá ser executado para que todas as dependências sejam bai
 
 Todas as IDE's exigem uma configuração específica para o servidor de aplicação, abaixo veremos como fazer o processo de configuração na IntelliJ IDEA Ultimate (que possui suporte ao JavaEE e servidores de aplicação) e no Netbeans 11. 
 
-* [Configurando no Netbeans](configurando-netbeans)
-* [Configurando na IntelliJ IDEA Ultimate](configurando-ij-idea-ultimate)
+* [Configurando no Netbeans](Configurando-no-Netbeans)
+* [Configurando na IntelliJ IDEA Ultimate](Configurando-na-IntelliJ-IDEA)

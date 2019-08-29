@@ -34,3 +34,29 @@ Pacote destinado ao núcleo do sistema, nele está localizada toda a "lógica de
 #### Infrastructure
 
 Como o próprio nome sugere, este pacote é responsável pelo suporte ao funcionamento do sistema. Nele iremos encontrar as classes e operações responsáveis por processos de inicialização, configuração de frameworks, envio de e-mails entre outros. Este pacote não recebe muitas alterações pois uma vez que a arquitetura esta consolidada, as configurações não tendem a mudar sempre.
+
+## Configurações
+
+O projeto apresenta alguns arquivos de configuração que possivelmente podem mudar de acordo com o seu ambiente mas as configurações mais importantes são feitas diretamente no application server, no caso do webBudget, o Wildfly.
+
+Para facilitar a busca pelos locais corretos de configuração, siga o mapa abaixo:
+
+#### Onde configuro o banco de dados? 
+
+Esta configuração é feita em duas partes, uma dentro do Wildfly onde poderá ser informado o usuário de acesso, senha, URL do banco de dados e configurações do pool de conexões e outra dentro do _persistence.xml_, onde podem ser configurados parâmetros do Hibernate, JPA e o nome JNDI da conexão criada no servidor.
+
+#### Onde configuro minha conta para envio de e-mails?
+
+Esta configuração é feita diretamente no Wildfly, via jBoss-cli ou editando diretamente o arquivo de configuração utilizado pelo servidor que poderá ser o _standalone.xml_ em caso de uma execução no modo standalone ou _domain.xml_ em caso de uma execução no modo domain, para ambos os casos, editar a seção `mail-session`.
+
+#### Quero utilizar LDAP/AD, onde posso configurar?
+
+TODO fazer!
+
+#### Como configurar múltiplos ambientes para o build?
+
+TODO fazer!
+
+#### Como traduzir o sistema para inglês ou espanhol?
+
+TODO fazer!

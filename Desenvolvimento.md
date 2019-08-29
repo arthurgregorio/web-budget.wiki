@@ -19,3 +19,18 @@ Um conhecimento profundo não é necessário, porém, tê-lo vai facilitar algun
 
 O código esta organizado de maneira que seja possível isolar cada camada do sistema de maneira simples e prática, facilitando o processo de manutenção e continuidade do sistema.
 
+TODO fazer imagem da estrutura
+
+De uma maneira resumida:
+
+#### Application
+
+Representa o local onde residem todos os componentes que interagem diretamente com a interface do sistema ou que compõem os comportamentos para que ela funcione.
+
+#### Domain
+
+Pacote destinado ao núcleo do sistema, nele está localizada toda a "lógica de negócios" do sistema, entidades e repositórios de acesso a dados. A maior parte das alterações a serem feitas no sistema alteram classes presentes dentro deste pacote.
+
+#### Infrastructure
+
+Como o próprio nome sugere, este pacote é responsável pelo suporte ao funcionamento do sistema. Nele iremos encontrar as classes e operações responsáveis por processos de inicialização, configuração de frameworks, envio de e-mails entre outros. Este pacote não recebe muitas alterações pois uma vez que a arquitetura esta consolidada, as configurações não tendem a mudar sempre.

@@ -10,7 +10,7 @@ Um build inicial deverá ser executado para que todas as dependências sejam bai
 
 ## Configurando o deploy
 
-Nesta seção vamos tratar da configuração do application server para execução do webBudget e também de como configurá-lo na sua IDE de preferência.
+A configuração do deploy consiste em duas partes: configurar o application server e em seguida adicioná-lo a sua IDE de preferência, vejamos abaixo.
 
 ### Configurando o Wildfly
 

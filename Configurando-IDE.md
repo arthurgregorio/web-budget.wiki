@@ -12,7 +12,7 @@ Um build inicial deverá ser executado para que todas as dependências sejam bai
 
 Nesta seção vamos tratar da configuração do application server para execução do webBudget e também de como configurá-lo na sua IDE de preferência.
 
-# Configurando o Wildfly
+### Configurando o Wildfly
 
 Antes de adicionarmos o Wildfly na IDE precisamos realizar um procedimento de configuração manual do servidor. 
 
@@ -20,7 +20,7 @@ Neste processo iremos adicionar um usuário administrador para acesso ao console
 
 Como esta configuração é bem genérica e serve para qualquer projeto fiz um tutorial em vídeo e disponibilizei em um post no meu blog, você poderá conferir [aqui](https://arthurgregorio.eti.br/blog/).
 
-# Configurando a IDE
+### Configurando a IDE
 
 Todas as IDE's exigem uma configuração específica para o servidor de aplicação, abaixo veremos como fazer o processo de configuração na IntelliJ IDEA Ultimate (que possui suporte ao JavaEE e servidores de aplicação) e no Netbeans 11. 
 

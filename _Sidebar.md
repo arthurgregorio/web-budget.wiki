@@ -1,7 +1,0 @@
-- [Home](Home)
-  - [Tecnologia e arquitetura](Tecnologia-e-Arquitetura)
-  - [Manual do Usuário](Manual-do-Usuario)
-  - [Manual do desenvolvedor](Manual-do-Desenvolvedor)
-    - [Configurando na IDE](Configurando-IDE)
-    - [Desenvolvimento](Desenvolvimento)
-  - [Guia de instalação e configuração](Guia-de-Instalacao-e-Configuracao)
